@@ -94,7 +94,7 @@ def main(page: ft.Page):
             height=48,
             border_radius=8,
             bgcolor="#24477A",
-            border=ft.border.all(3, NAVY),
+            border=ft.Border.all(3, NAVY),
             alignment=ft.Alignment(0, 0),
             content=ft.Icon(ft.Icons.MEMORY_ROUNDED, size=32, color=LIME),
         ),
