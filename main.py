@@ -44,10 +44,10 @@ def main(page: ft.Page):
             height=50 if is_primary else 48,
             border_radius=10,
             bgcolor=bg_color,
-            border=ft.border.all(1.5 if is_primary else 1, border_color),
+            border=ft.Border.all(1.5 if is_primary else 1, border_color),
             ink=True,
             on_click=action,
-            padding=ft.padding.symmetric(horizontal=14),
+            padding=ft.Padding.symmetric(horizontal=14),
             animate=ft.Animation(150, ft.AnimationCurve.EASE_OUT),
             content=ft.Row(
                 alignment=ft.MainAxisAlignment.CENTER,
@@ -71,7 +71,7 @@ def main(page: ft.Page):
             if is_primary:
                 btn.bgcolor = "#D6FA57" if is_hovered else LIME
             else:
-                btn.border = ft.border.all(1, LIME if is_hovered else BORDER_DEFAULT)
+                btn.border = ft.Border.all(1, LIME if is_hovered else BORDER_DEFAULT)
                 btn.bgcolor = CARD if is_hovered else CARD_DARK
             btn.update()
 
