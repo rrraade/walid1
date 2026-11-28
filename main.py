@@ -103,7 +103,7 @@ def main(page: ft.Page):
     content = ft.Container(
         expand=True,
         width=430,
-        padding=ft.padding.only(left=20, right=20, top=28, bottom=20),
+        padding=ft.Padding.only(left=20, right=20, top=28, bottom=20),
         content=ft.Column(
             expand=True,
             horizontal_alignment=ft.CrossAxisAlignment.CENTER,
